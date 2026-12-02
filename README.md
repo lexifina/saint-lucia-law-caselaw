@@ -1,6 +1,6 @@
 # Saint Lucia: case law in git
 
-Judgments of the Eastern Caribbean Supreme Court in and for Saint Lucia (the High Court of Justice and the Eastern Caribbean Court of Appeal), and of the Privy Council on appeal, as the Eastern Caribbean Supreme Court publishes them on [judgments.eccourts.org](https://judgments.eccourts.org/category/saint-lucia/): one file and one commit per decision, dated noon America/St_Lucia on the day of judgment the court records. Private.
+Judgments of the Eastern Caribbean Supreme Court in and for Saint Lucia (the High Court of Justice and the Eastern Caribbean Court of Appeal), and of the Privy Council on appeal, as the Eastern Caribbean Supreme Court publishes them on [judgments.eccourts.org](https://judgments.eccourts.org/category/saint-lucia/): one file and one commit per decision, dated noon America/St_Lucia on the day of judgment the court records.
 
 **What is in it now:** 1535 decisions (1282 High Court, 251 Court of Appeal, 2 Privy Council), 1975 to 2026, under `high-court/`, `court-of-appeal/`, `privy-council/`, by year. The site lists 1784 Saint Lucia entries; the rest are listed below.
 
