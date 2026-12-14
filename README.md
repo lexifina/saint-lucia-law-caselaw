@@ -2,9 +2,9 @@
 
 Judgments of the Eastern Caribbean Supreme Court in and for Saint Lucia (the High Court of Justice and the Eastern Caribbean Court of Appeal), and of the Privy Council on appeal, as the Eastern Caribbean Supreme Court publishes them on [judgments.eccourts.org](https://judgments.eccourts.org/category/saint-lucia/): one file and one commit per decision, dated noon America/St_Lucia on the day of judgment the court records.
 
-**What is in it now:** 1560 decisions (1294 High Court, 264 Court of Appeal, 2 Privy Council), 1975 to 2026, under `high-court/`, `court-of-appeal/`, `privy-council/`, by year. The site lists 1784 Saint Lucia entries; the rest are listed below.
+**What is in it now:** 1562 decisions (1294 High Court, 266 Court of Appeal, 2 Privy Council), 1975 to 2026, under `high-court/`, `court-of-appeal/`, `privy-council/`, by year. The site lists 1784 Saint Lucia entries; the rest are listed below.
 
-The text is the court site's own text of each judgment, as its WordPress API serves it, or, where the site serves no text, the text layer of the linked PDF; 25 judgments whose PDF is page scans with no text layer are read by OCR (Tesseract, locally) and say so in their header and commit (`Text-source: text by OCR ...`); their text is checked against the vocabulary of the court's typed judgments and the year of judgment, and goes through the same protection, but is not proof-read; otherwise nothing is checked against the PDF. Each commit carries `Court:`, `Decided:`, `In-force:`, `Text-source:`, `Source:` and `Source-pdf:` trailers, and `Case-number:` where the site records one.
+The text is the court site's own text of each judgment, as its WordPress API serves it, or, where the site serves no text, the text layer of the linked PDF; 27 judgments whose PDF is page scans with no text layer are read by OCR (Tesseract, locally) and say so in their header and commit (`Text-source: text by OCR ...`); their text is checked against the vocabulary of the court's typed judgments and the year of judgment, and goes through the same protection, but is not proof-read; otherwise nothing is checked against the PDF. Each commit carries `Court:`, `Decided:`, `In-force:`, `Text-source:`, `Source:` and `Source-pdf:` trailers, and `Case-number:` where the site records one.
 
 ## Left out
 
@@ -34,11 +34,9 @@ The text is the court site's own text of each judgment, as its WordPress API ser
 - DHILOMENE DETERVILLE v MATHILDA DETERVILLE (https://judgments.eccourts.org/dhilomene-deterville-v-mathilda-deterville/): not a judgment category (digest or other)
 - Peter Jn Marie et al v Laurima Lowrie et al (https://judgments.eccourts.org/peter-jn-marie-et-al-v-laurima-lowrie-et-al/): no day of judgment recorded
 - Isis Homestyle Limited v Christopher Brian Beeching (https://judgments.eccourts.org/isis-homestyle-limited-v-christopher-brian-beeching/): no day of judgment recorded
-- Unique Investment Limited v Marie Bernadette St. Romain (https://judgments.eccourts.org/unique-investment-limited-v-marie-bernadette-st-romain/): the PDF is page scans with no text layer (not OCRed)
 - Nellie Vitalis v W.D.S Sanchez (https://judgments.eccourts.org/nellie-vitalis-v-w-d-s-sanchez/): the PDF is page scans with no text layer (not OCRed)
 - Nellia Vitalis 8E 053 v Wallace Domingo Sanchez (https://judgments.eccourts.org/nellia-vitalis-8e-053-v-wallace-domingo-sanchez/): the PDF is page scans with no text layer (not OCRed)
 - Ronald Richardson v The Queen (https://judgments.eccourts.org/ronald-richardson-v-the-queen/): the PDF is page scans with no text layer (not OCRed)
-- Wayne Brown v Malcolm Charles (https://judgments.eccourts.org/wayne-brown-v-malcolm-charles/): the PDF is page scans with no text layer (not OCRed)
 - Imperial Protection Services Inc. v Blue Coral Limited (https://judgments.eccourts.org/imperial-protection-services-inc-v-blue-coral-limited/): no day of judgment recorded
 - Anne Magaret Henry v Dr. Horatius Jeffers (https://judgments.eccourts.org/anne-magaret-henry-v-dr-horatius-jeffers/): no day of judgment recorded
 - Eghan Modeste v Nagicor (St Lucia) Limited (https://judgments.eccourts.org/eghan-modeste-v-nagicor-st-lucia-limited/): no day of judgment recorded
